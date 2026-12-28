@@ -1,24 +1,25 @@
 <div align="center">
 
 <!-- Animated Waving Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:06B6D4&height=220&section=header&text=Shahin%20Sharkar&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=JACK%20THE%20RIPPER%20%7C%20Systems%20%E2%80%A2%20GPU%20Bring-Up%20%E2%80%A2%20Android%20Dev&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E293B,100:38BDF8&height=200&section=header&text=Shahin%20Sharkar&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Systems%20Tinkering%20%E2%80%A2%20Graphics%20Bring-Up%20%E2%80%A2%20Android%20Dev&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
 
-<!-- Multiline Dynamic Typing SVG -->
+<!-- Subtle Dynamic Typing Line -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=70&lines=%3E+Building+AMDMacGPU%3A+KEXTs%2C+PM4+rings+%26+Metal-to-Vulkan;%3E+Android+Dev+%E2%80%A2+BA+Candidate+%E2%80%A2+Always+Debugging" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Currently+deep+in+AMDMacGPU+kernel+%26+display+bring-up;Bridging+Metal%2C+Vulkan%2C+and+Darwin+libdrm;Building+Android+tools+%26+studying+for+my+B.A.;Breaking+things+carefully+so+I+learn+how+they+work" alt="Typing SVG" />
 </a>
 
-<!-- Profile Views + Action Badges -->
+<br/>
+
 <p>
-  <img src="https://komarev.com/ghpvc/?username=jacksproject&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=jacksproject&label=VISITS&color=0EA5E9&style=flat-square" alt="Profile Views" />
   <a href="https://t.me/jack_is_noob" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-@jack_is_noob-0088CC?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-@jack_is_noob-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="https://instagram.com/_jack__insta_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-_jack__insta_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-_jack__insta_-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://sourceforge.net/projects/jack-the-ripper/files/latest/download" target="_blank">
-    <img src="https://img.shields.io/sourceforge/dt/jack-the-ripper.svg?style=for-the-badge&logo=sourceforge&logoColor=white&color=06B6D4&label=Downloads" alt="SourceForge Downloads" />
+    <img src="https://img.shields.io/sourceforge/dt/jack-the-ripper.svg?style=flat-square&color=38BDF8&label=SourceForge%20Downloads" alt="SourceForge Downloads" />
   </a>
 </p>
 
@@ -26,111 +27,83 @@
 
 ---
 
-## `>_` System Profile
+### Hey, I'm Shahin 👋
 
-```yaml
-developer   : Shahin Sharkar (aka jack the ripper)
-role        : Low-level systems tinkerer & Android developer
-education   : B.A. (Bachelor of Arts)
-active_repo : AMDMacGPU (AMD Hackintosh graphics acceleration)
-mood        : Send jokes & shader traces on Telegram
-```
+Most of my time goes into poking at hardware registers, writing glue code that probably shouldn't exist, and figuring out how modern GPUs actually talk to macOS. Right now, I'm pouring most of my energy into **AMDMacGPU**—getting AMD graphics acceleration working cleanly on Darwin via custom KEXTs, display pipelines, and a Metal-to-Vulkan bridge.
+
+Outside of kernel panics and shader traces, I'm pursuing a **Bachelor of Arts**, tinkering with **Android development**, and keeping my workflow lightweight. I learn best by building things that are slightly out of my comfort zone and debugging them until they click.
+
+If you're into low-level graphics, Hackintosh internals, or just want to swap notes (or a good joke), reach out on Telegram.
 
 ---
 
-## 🛠️ Tech Stack & Tooling
-
-<div align="center">
-
-**Systems, Graphics & Bring-Up**
-<br/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/macOS_KEXT-0F172A?style=for-the-badge&logo=apple&logoColor=white" alt="macOS KEXT" />
-<img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan" />
-<img src="https://img.shields.io/badge/Metal-6366F1?style=for-the-badge&logo=apple&logoColor=white" alt="Metal" />
-<img src="https://img.shields.io/badge/Meson-0078D4?style=for-the-badge&logo=meson&logoColor=white" alt="Meson" />
-
-<br/><br/>
-
-**Mobile, DevOps & Workflow**
-<br/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/SSH-06B6D4?style=for-the-badge&logo=gnubash&logoColor=white" alt="SSH" />
-
-</div>
-
----
-
-## 🧬 Active Project: AMDMacGPU Architecture
+### What I'm Building Right Now
 
 <details open>
-<summary><b>Click to expand / collapse milestone breakdown</b></summary>
+<summary><b>AMDMacGPU — Architecture & Current Focus</b></summary>
 
 <br/>
 
-| Layer | Component | Focus Areas |
+| Subsystem | Components | What's Actually Happening |
 | :--- | :--- | :--- |
-| **Kernel Bring-Up** | `AMDGPUBringup.kext` | IP Discovery, SMN/PSP/SMU probes, VRAM/GART allocation, PM4 command rings & fences |
-| **Display & FB** | `AMDMacGPUFB.kext` | DCN probing, AUX/I2C EDID modes, HUBP0 page-flip, CRTC timing, hardware cursor & VBlank |
-| **Userspace / Probe** | `amdgpu-probe` & `libdrm` shim | Register diffs, Darwin `libdrm` compatibility, `kSelectorGetIpBlocks` / `SubmitCs` |
-| **Shader / Metal** | `AMDMacGPUMetal.bundle` & Mesa RADV | Metal-to-Vulkan translation, AIR-to-SPIR-V harness, Meson builds & CI |
+| **Kernel Bring-Up** | `AMDGPUBringup.kext` | IP discovery, SMN/PSP/SMU probes, VRAM/GART allocation, PM4 command rings, and fence signaling. |
+| **Display Engine** | `AMDMacGPUFB.kext` | DCN probing, AUX/I2C EDID parsing, HUBP0 page-flips, CRTC timing, hardware cursor, and VBlank hooks. |
+| **Userspace & Shim** | `amdgpu-probe`, `libdrm` | Register diff tooling, Darwin `libdrm` compatibility layer, and `kSelectorGetIpBlocks` / `SubmitCs` paths. |
+| **Shaders & API** | `AMDMacGPUMetal.bundle`, Mesa RADV | Metal-to-Vulkan translation, AIR-to-SPIR-V test harness, Meson cross-builds, and CI verification. |
 
 </details>
 
 ---
 
-## 📌 Featured Repositories
+### Everyday Stack
 
 <div align="center">
 
-<a href="https://github.com/jacksproject/jacksproject">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacksproject&repo=jacksproject&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=06B6D4&icon_color=6366F1" alt="jacksproject repo" />
-</a>
+| Domain | Tools & Languages |
+| :--- | :--- |
+| **Graphics & Systems** | `C++` · `Rust` · `macOS IOKit / KEXT` · `Vulkan` · `Metal` · `Meson` |
+| **Mobile & Tooling** | `Android` · `Git` · `GitHub Actions` · `Linux` · `SSH` |
+
+</div>
+
+---
+
+### Featured Work
+
+<div align="center">
+
 <a href="https://github.com/jacksproject/AMDMacGPU">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacksproject&repo=AMDMacGPU&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=06B6D4&icon_color=6366F1" alt="AMDMacGPU repo" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacksproject&repo=AMDMacGPU&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9" alt="AMDMacGPU Repository" />
+</a>
+<a href="https://github.com/jacksproject/jacksproject">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacksproject&repo=jacksproject&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9" alt="jacksproject Repository" />
 </a>
 
 </div>
 
 ---
 
-## 📊 Live Telemetry & Activity
+### Activity & Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jacksproject&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=06B6D4&icon_color=6366F1&ring_color=06B6D4" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jacksproject&hide=css,java,html&theme=tokyonight&layout=compact&hide_border=true&bg_color=0F172A&title_color=06B6D4" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=jacksproject&count_private=true&show_icons=true&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9&ring_color=38BDF8" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jacksproject&hide=css,java,html&theme=nord&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jacksproject&theme=tokyonight&hide_border=true&background=0F172A&ring=6366F1&fire=06B6D4&currStreakLabel=06B6D4" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jacksproject&theme=nord&hide_border=true&background=0B1120&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=jacksproject&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jacksproject&theme=tokyo-night&bg_color=0F172A&color=06B6D4&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jacksproject&theme=react-dark&bg_color=0B1120&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-## 😂 Random Dev Joke
-
+<!-- Animated Footer Wave -->
 <div align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random Dev Joke" />
-</div>
-
----
-
-<!-- Animated Waving Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:0F172A&height=120&section=footer" width="100%" alt="Footer Wave" />
-  <sub>© Shahin Sharkar • <em>"It's just a start."</em></sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E293B,100:0B1120&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <sub>Built and broken by Shahin Sharkar · Always learning.</sub>
 </div>
