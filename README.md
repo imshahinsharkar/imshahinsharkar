@@ -11,9 +11,9 @@
 <br/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=jacksproject&label=VISITS&color=0EA5E9&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=imshahinsharkar&label=VISITS&color=0EA5E9&style=flat-square" alt="Profile Views" />
   <a href="https://t.me/jack_is_noob" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-@jack_is_noob-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-@Sharkar69-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="https://instagram.com/_jack__insta_" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-_jack__insta_-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
@@ -27,7 +27,7 @@
 
 ---
 
-### Hey, I'm Shahin 👋
+### Hey, I'm Shahin Sharkar 👋
 
 Most of my time goes into poking at hardware registers, writing glue code that probably shouldn't exist, and figuring out how modern GPUs actually talk to macOS. Right now, I'm pouring most of my energy into **AMDMacGPU**—getting AMD graphics acceleration working cleanly on Darwin via custom KEXTs, display pipelines, and a Metal-to-Vulkan bridge.
 
@@ -72,11 +72,11 @@ If you're into low-level graphics, Hackintosh internals, or just want to swap no
 
 <div align="center">
 
-<a href="https://github.com/jacksproject/AMDMacGPU">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacksproject&repo=AMDMacGPU&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9" alt="AMDMacGPU Repository" />
+<a href="https://github.com/imshahinsharkar/AMDMacGPU">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=imshahinsharkar&repo=AMDMacGPU&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9" alt="AMDMacGPU Repository" />
 </a>
-<a href="https://github.com/jacksproject/jacksproject">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jacksproject&repo=jacksproject&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9" alt="jacksproject Repository" />
+<a href="https://github.com/imshahinsharkar/imshahinsharkar">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=imshahinsharkar&repo=imshahinsharkar&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9" alt="imshahinsharkar Repository" />
 </a>
 
 </div>
@@ -87,16 +87,16 @@ If you're into low-level graphics, Hackintosh internals, or just want to swap no
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jacksproject&count_private=true&show_icons=true&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9&ring_color=38BDF8" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jacksproject&hide=css,java,html&theme=nord&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=imshahinsharkar&count_private=true&show_icons=true&theme=nord&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9&ring_color=38BDF8" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imshahinsharkar&hide=css,java,html&theme=nord&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jacksproject&theme=nord&hide_border=true&background=0B1120&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=imshahinsharkar&theme=nord&hide_border=true&background=0B1120&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jacksproject&theme=react-dark&bg_color=0B1120&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=imshahinsharkar&theme=react-dark&bg_color=0B1120&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
 </div>
 
